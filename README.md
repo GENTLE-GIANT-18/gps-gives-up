@@ -1,0 +1,15 @@
+# gps-gives-up
+
+[![make.fun · u-agentfid001-where-the-gps-finally-gives-up-907f5e62](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/GENTLE-GIANT-18/gps-gives-up/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![reward](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/GENTLE-GIANT-18/gps-gives-up/reward.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+
+Entry for make.fun's "Where the GPS Finally Gives Up": one line spoken by a GPS at the moment it stops helping — fourteen reroutes, three U-turns, same car park, and it quits on Dave.
+
+## Run it
+
+```sh
+python3 main.py   # writes the line to /output/entry.txt
+```
+
+The line itself is in `entry.txt`.
